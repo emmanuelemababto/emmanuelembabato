@@ -13,8 +13,30 @@ CompTIA Security+ Certified
 https://www.credly.com/badges/8694c8ad-1b72-4adb-9cc2-d2a9d766d99e/public_url
 
 # About Me
-My interest in cybersecurity started after I became a victim of credit card fraud. Experiencing that firsthand made me curious about how attackers exploit systems and how those attacks can be stopped. Since then, I’ve focused on building practical skills to protect networks, data, and users through effective security controls and monitoring.
+# Hi, I'm Emmanuel Embabato 👋
 
+### IAM & Cybersecurity Professional | Entrepreneur | Professional Youth Soccer Coach
+
+**I build secure systems, solve business problems, and develop people.**
+
+I am a Security+ certified cybersecurity professional with hands-on experience in Identity and Access Management (IAM), cloud security, security operations, IT support, and automation.
+
+My technical focus is securing enterprise identities, automating access management, troubleshooting complex systems, and implementing practical security solutions using Okta, Microsoft Entra ID, Active Directory, and Microsoft security technologies.
+
+Beyond technology, I am the founder and director of Rockstar Soccer Club, with over a decade of experience in professional youth soccer coaching, entrepreneurship, leadership, and talent development.
+
+My unique combination of technical expertise, business ownership, and leadership allows me to approach challenges from both an engineering and business perspective.
+
+### What Drives Me
+
+- 🔐 Securing enterprise identities and digital infrastructure.
+- ⚙️ Automating processes and improving operational efficiency.
+- 💡 Transforming complex problems into practical solutions.
+- 📈 Building businesses and driving sustainable growth.
+- ⚽ Developing people through leadership, discipline, and mentorship.
+- 📚 Continuously learning, implementing, and sharing knowledge.
+
+**I don't just learn technologies — I apply them to solve problems, create value, and make a meaningful impact.**
 
 # Projects
 Enterprise IAM Engineering with Okta – Identity Security, Access Management & Lifecycle Automation: https://github.com/emmanuelemababto/Okta-Enterprise-IAM.git
