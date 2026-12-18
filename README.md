@@ -10,14 +10,14 @@ Bachelor's Degree in information cybersecurity in progress - 2026
 CompTIA Security+ Certified  
 
 <img width="396" height="307" alt="Image" src="https://github.com/user-attachments/assets/1fa49cbb-1f8c-42d2-bb77-16886bbe72ae" />
-## https://www.credly.com/badges/8694c8ad-1b72-4adb-9cc2-d2a9d766d99e/public_url
+https://www.credly.com/badges/8694c8ad-1b72-4adb-9cc2-d2a9d766d99e/public_url
 
 # About Me
 My interest in cybersecurity started after I became a victim of credit card fraud. Experiencing that firsthand made me curious about how attackers exploit systems and how those attacks can be stopped. Since then, I’ve focused on building practical skills to protect networks, data, and users through effective security controls and monitoring.
 
 
 # Projects
-Enterprise IAM Engineering with Okta – Identity Security, Access Management & Lifecycle Automation: 
+Enterprise IAM Engineering with Okta – Identity Security, Access Management & Lifecycle Automation: https://github.com/emmanuelemababto/Okta-Enterprise-IAM.git
 
 Basic Employee Onboarding (AD & RBAC) Northstar Medical Group | Identity & Access Management Lab:https://github.com/emmanuelemababto/Basic-Employee-Onboarding-AD-RBAC-.git
 
